@@ -37,6 +37,10 @@ flutter build apk --release           # ملف APK للتجربة
 - الباسورد: في Play Console ← App content ← App access، ومحفوظ في الخزنة عندنا.
 - الحساب مفعّل على البرودكشن وجاهز للدخول مباشرة من غير أي رمز تحقق.
 
+## سياسة الخصوصية
+
+https://umar-essayed.github.io/zcargo-privacy/ (المصدر: `umar-essayed/zcargo-privacy`)
+
 ## معلومات عامة
 
 - API: `https://zcargo-api.vercel.app`
