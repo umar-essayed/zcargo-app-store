@@ -1,0 +1,599 @@
+{
+  "@@locale": "ar",
+  "appTitle": "ZCargo",
+  "login": "تسجيل الدخول",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة السر",
+  "signIn": "دخول",
+  "logout": "خروج",
+  "orders": "الطلبات",
+  "orderDetails": "تفاصيل الطلب",
+  "tracking": "تتبع الشحنة",
+  "wallet": "المحفظة",
+  "profile": "حسابي",
+  "refreshLocation": "تحديث الموقع",
+  "retry": "إعادة المحاولة",
+  "noOrders": "لا توجد طلبات بعد",
+  "status": "الحالة",
+  "reference": "المرجع",
+  "pickup": "الاستلام",
+  "dropoff": "التسليم",
+  "weight": "الوزن (كجم)",
+  "lastUpdate": "آخر تحديث",
+  "driverTrips": "رحلاتي",
+  "dispatcherBoard": "لوحة الحركة",
+  "adminDashboard": "لوحة العمليات",
+  "errorGeneric": "حدث خطأ، جرّب تاني",
+  "sessionExpired": "انتهت الجلسة، سجّل الدخول من جديد",
+  "permissions": "الصلاحيات",
+  "role": "الدور",
+  "company": "الشركة",
+  "notConfigured": "التطبيق مش قادر يتصل دلوقتي. جرّب تاني بعد شوية.",
+  "live": "مباشر",
+  "noPosition": "لا يوجد موقع بعد",
+  "cod": "الدفع عند الاستلام",
+  "noCollections": "لا توجد تحصيلات",
+  "expected": "المتوقع",
+  "collected": "المحصّل",
+  "shortfall": "نقص في النقدية",
+  "settlementPreview": "معاينة التسوية",
+  "commission": "العمولة",
+  "handlingFee": "رسوم المناولة",
+  "netToCompany": "صافي الشركة",
+  "holdDays": "أيام الحجز",
+  "close": "إغلاق",
+  "collect": "تسجيل التحصيل",
+  "handover": "تسليم النقدية",
+  "transactions": "الحركات",
+  "noTransactions": "لا توجد حركات",
+  "available": "المتاح",
+  "held": "المحجوز",
+  "creditLimit": "حد الائتمان",
+  "noAccount": "لا يوجد حساب محفظة لهذا المستخدم",
+  "noTrips": "لا توجد رحلات",
+  "truck": "الشاحنة",
+  "nextAction": "الإجراء التالي",
+  "cargo": "الوصف",
+  "price": "السعر",
+  "loginSubtitle": "سجّل دخولك لمتابعة شحناتك ومحفظتك",
+  "invalidEmail": "أدخل بريدًا صحيحًا",
+  "invalidPassword": "كلمة السر 6 أحرف على الأقل",
+  "secureLogin": "دخول آمن — لا نحفظ كلمة السر على الجهاز",
+  "greeting": "أهلاً بك",
+  "activeShipments": "شحنات نشطة",
+  "shipmentUnit": "شحنة",
+  "inTransit": "في الطريق",
+  "delivered": "تم التسليم",
+  "recentOrders": "أحدث الطلبات",
+  "noOrdersHint": "أنشئ طلبًا جديدًا ليظهر هنا",
+  "orderValue": "قيمة الطلب",
+  "priceOnQuote": "السعر عند التسعير",
+  "route": "المسار",
+  "shipmentDetails": "بيانات الشحنة",
+  "liveTracking": "تتبع مباشر",
+  "distanceToNext": "للمحطة القادمة",
+  "speed": "السرعة",
+  "openStreetMap": "OpenStreetMap",
+  "expectedToCollect": "المتوقع تحصيله",
+  "collectionUnit": "تحصيل",
+  "todayTrips": "رحلات اليوم",
+  "myTrips": "رحلاتي",
+  "noActionAvailable": "لا يوجد إجراء متاح",
+  "language": "اللغة",
+  "arabic": "العربية",
+  "notifications": "الإشعارات",
+  "notificationsOn": "مفعّلة",
+  "confirm": "تأكيد",
+  "details": "التفاصيل",
+  "statusDraft": "مسودة",
+  "statusQuoted": "تم التسعير",
+  "statusConfirmed": "مؤكد",
+  "statusScheduled": "مجدولة",
+  "statusAssigned": "تم تعيين الشحنة",
+  "statusInProgress": "قيد التنفيذ",
+  "statusDriverEnRoute": "السائق في الطريق للاستلام",
+  "statusAtPickup": "عند نقطة الاستلام",
+  "statusLoaded": "تم التحميل",
+  "statusInTransit": "في الطريق",
+  "statusAtDropoff": "عند نقطة التسليم",
+  "statusDelivered": "تم التسليم",
+  "statusCompleted": "مكتملة",
+  "statusFailed": "تعذّرت",
+  "statusClosed": "مغلق",
+  "statusCancelled": "ملغي",
+  "statusPending": "بانتظار التحصيل",
+  "statusCollected": "تم التحصيل",
+  "statusSettled": "تمت التسوية",
+  "statusShort": "نقص في النقدية",
+  "statusRefused": "مرفوض",
+  "statusReturned": "مرتجع",
+  "statusUnknown": "غير معروف",
+  "ticketOpen": "مفتوحة",
+  "ticketAnswered": "تم الرد",
+  "ticketClosed": "مقفولة",
+  "noCompanyTitle": "الحساب مش مربوط بشركة",
+  "noCompanyBody": "دخلت بنجاح، لكن حسابك لسه مش مربوط بشركة على زد كارجو. الطلبات والشحنات والمحفظة كلها بتحتاج شركة.",
+  "noCompanyHint": "كلّم الدعم أو مسؤول الشركة عشان يربط حسابك، وبعدها سجّل دخول تاني.",
+  "signedInAs": "مسجّل بـ",
+  "collectionsCount": "{count} تحصيل",
+  "@collectionsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "driverStageScheduled": "مجدولة",
+  "driverStageAssigned": "مُسندة لك",
+  "driverStageEnRoute": "في الطريق للاستلام",
+  "driverStageAtPickup": "عند الاستلام",
+  "driverStageLoaded": "تم التحميل",
+  "driverStageInTransit": "في الطريق",
+  "driverStageAtDropoff": "عند التسليم",
+  "driverStageDelivered": "تم التسليم",
+  "driverStageCompleted": "مكتملة",
+  "driverStageClosed": "مغلقة",
+  "driverStageCancelled": "ملغاة",
+  "driverStageFailed": "تعذّرت",
+  "driverActionEnRoute": "قبول الرحلة والتحرك",
+  "driverActionAtPickup": "وصلت نقطة الاستلام",
+  "driverActionLoaded": "تم التحميل",
+  "driverActionStart": "بدء الرحلة",
+  "driverActionAtDropoff": "وصلت نقطة التسليم",
+  "driverActionDelivered": "تأكيد التسليم",
+  "driverActionFailed": "تعذّرت الرحلة",
+  "driverActionCancel": "إلغاء",
+  "settingsTitle": "الإعدادات",
+  "settingsSectionAccount": "الحساب",
+  "settingsProfile": "الملف الشخصي",
+  "settingsNameUnset": "لم يُحدد الاسم",
+  "settingsEmail": "البريد الإلكتروني",
+  "settingsPhone": "رقم الهاتف",
+  "settingsPhoneMissing": "لم يُضف",
+  "settingsSectionService": "الخدمة",
+  "settingsAddresses": "العناوين المحفوظة",
+  "settingsAddressesSubtitle": "الاستلام والتسليم",
+  "settingsNotifications": "الإشعارات",
+  "settingsUnread": "{count} غير مقروء",
+  "settingsNoNew": "لا جديد",
+  "settingsNotifPrefs": "تفضيلات الإشعارات",
+  "settingsNotifPrefsSubtitle": "اختار اللي يوصلك وإيه لأ",
+  "settingsSupport": "الدعم",
+  "settingsSupportSubtitle": "تذاكر ومتابعة",
+  "settingsSectionApp": "التطبيق",
+  "settingsGuide": "دليل التطبيق",
+  "settingsGuideSubtitle": "كيف يعمل، والصور وتراخيصها",
+  "settingsLanguage": "اللغة",
+  "settingsLanguageValue": "العربية",
+  "settingsAbout": "عن زد كارجو",
+  "settingsAboutSubtitle": "الإصدار 1.1.0",
+  "settingsSignOut": "تسجيل الخروج",
+  "@settingsUnread": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clientHomeGreeting": "أهلاً بك",
+  "clientHomeGreetingName": "أهلاً، {name}",
+  "clientHomePrompt": "إيه اللي محتاج تشحنه النهاردة؟",
+  "clientHomeServices": "الخدمات",
+  "clientHomeHeroFallback": "خدمات نقل وشحن البضائع",
+  "clientHomeServiceFurniture": "نقل أثاث",
+  "clientHomeServiceFurnitureSub": "من وإلى باب البيت",
+  "clientHomeServiceGovernorates": "شحن محافظات",
+  "clientHomeServiceGovernoratesSub": "بين كل المحافظات",
+  "clientHomeServiceParcel": "شحن طرد",
+  "clientHomeServiceParcelSub": "طرود صغيرة",
+  "clientHomeServiceFreight": "شحن بضائع",
+  "clientHomeServiceFreightSub": "حمولات تجارية",
+  "clientHomeServiceTracking": "تتبع الشحنة",
+  "clientHomeServiceTrackingSub": "موقع مباشر",
+  "clientHomeServiceSupport": "الدعم",
+  "clientHomeServiceSupportSub": "تواصل معنا",
+  "clientHomeIntlShipping": "شحن دولي",
+  "clientHomeIntlShippingSub": "من وإلى مصر — سعر ومدة متوقعة",
+  "clientHomeOrderNow": "لطلب شحنة الآن",
+  "@clientHomeGreetingName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "statusAvailable": "متاحة",
+  "statusOnTrip": "في رحلة",
+  "statusActive": "نشط",
+  "statusSuspended": "موقوف",
+  "createOrderTitle": "طلب شحن جديد",
+  "createRouteIntl": "مسار الشحنة",
+  "createRouteDomestic": "الاستلام والتسليم",
+  "createCargoSection": "الحمولة",
+  "createIntlSection": "الشحن الدولي",
+  "createExtraSection": "بيانات إضافية",
+  "createShippingMode": "طريقة الشحن",
+  "modeSea": "بحري",
+  "modeAir": "جوي",
+  "createSeaRate": "45 ج.م/كجم",
+  "createAirRate": "320 ج.م/كجم",
+  "createIncoterm": "شروط التسليم",
+  "createClientRef": "مرجع داخلي (اختياري)",
+  "createCargoDesc": "وصف البضاعة (اختياري)",
+  "createCargoDescHint": "أثاث مكتبي مفكك",
+  "createSubmit": "إنشاء الطلب وتسعيره",
+  "createPricingIntl": "السعر بيتحسب من الوزن الحجمي والشحن والجمارك والمستندات، وبتشوف التفاصيل بعد الإرسال.",
+  "createPricingDomestic": "السعر بيتحسب من المسافة ونوع العربية والإضافات، وبتشوف التفاصيل بعد الإرسال.",
+  "createNoAddresses": "لا توجد عناوين محفوظة. أضف عنواناً بإحداثياته ليُحسب المسار.",
+  "createAddAddress": "إضافة عنوان",
+  "createPickupAddress": "عنوان الاستلام",
+  "createDropoffAddress": "عنوان التسليم",
+  "createPickupRequired": "اختر عنوان الاستلام",
+  "createDropoffRequired": "اختر عنوان التسليم",
+  "createTruckClass": "فئة الشاحنة",
+  "createTruckClassRequired": "اختر فئة الشاحنة",
+  "createOriginCountry": "بلد المنشأ",
+  "createDestCountry": "بلد الوصول",
+  "createDestCountryHint": "السعودية",
+  "createOriginCity": "مدينة الشحن",
+  "createOriginCityHint": "الإسكندرية",
+  "createDestCity": "مدينة الوصول",
+  "createDestCityHint": "جدة",
+  "requiredField": "مطلوب",
+  "volumeM3": "الحجم (م³)",
+  "createWeightInvalid": "وزن غير صحيح",
+  "createVolumeInvalid": "حجم غير صحيح",
+  "createNeedsCooling": "يحتاج تبريد",
+  "createNeedsCoolingHint": "شاحنة مبردة ورسوم تبريد",
+  "createScopeDomestic": "داخل مصر",
+  "createScopeIntl": "شحن دولي",
+  "createResultTitle": "تم إنشاء الطلب",
+  "createOrderNo": "رقم الطلب",
+  "createReference": "المرجع",
+  "createChargeableWeight": "الوزن الحجمي",
+  "createFreight": "الشحن",
+  "createCustoms": "الجمارك",
+  "createDocs": "المستندات",
+  "createModeLabel": "الطريقة",
+  "createDistance": "المسافة",
+  "createBaseFare": "أجرة أساس",
+  "createDistanceFare": "أجرة المسافة",
+  "createWeightFare": "أجرة الوزن",
+  "createCoolingFee": "تبريد",
+  "createTaxPercent": "ضريبة ({percent}%)",
+  "@createTaxPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "createTotal": "الإجمالي",
+  "createQuoteIncomplete": "أُنشئ الطلب لكن التسعير لم يكتمل ({error}).",
+  "@createQuoteIncomplete": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "createViewOrder": "عرض الطلب",
+  "createErrDistance": "المسافة غير متاحة: العنوان المحفوظ لا يحتوي إحداثيات. أضف العنوان بإحداثياته من صفحة العناوين.",
+  "createErrCargo": "الوزن والحجم مطلوبان وأكبر من صفر.",
+  "createErrNetwork": "مفيش اتصال بالإنترنت. اتأكد من الشبكة وجرّب تاني.",
+  "createErrGeneric": "تعذر إنشاء الطلب ({code}).",
+  "@createErrGeneric": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "createAddressJoin": "{city}، {country}",
+  "@createAddressJoin": {
+    "placeholders": {
+      "city": {
+        "type": "String"
+      },
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "createOriginCountryDefault": "مصر",
+  "unitKg": "{value} كجم",
+  "@unitKg": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "unitKm": "{value} كم",
+  "@unitKm": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "moneyEgp": "{amount} ج.م",
+  "@moneyEgp": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "createErrWeight": "الوزن أكبر من سعة الشاحنة المختارة. اختر شاحنة أكبر أو قلّل الحمولة. الشحن الزائد على مسؤولية العميل دون أدنى مسؤولية على الشركة.",
+  "createErrVolume": "الحجم أكبر من سعة الشاحنة المختارة. اختر شاحنة أكبر أو قلّل الحجم. الشحن الزائد على مسؤولية العميل دون أدنى مسؤولية على الشركة.",
+  "createErrCooling": "الشاحنة المختارة مش مبردة. اختر شاحنة مبردة أو ألغِ التبريد.",
+  "adminAccessDenied": "مكتب العمليات مقصور على أدمن المنصة",
+  "adminAccessDeniedHint": "حسابك مش مفعّل كمدير. كلّم صاحب الحساب لو المفروض يكون عندك الصلاحية دي.",
+  "adminOrders": "الطلبات",
+  "adminFleet": "الأسطول",
+  "adminCustomers": "العملاء",
+  "adminMoney": "النقدية",
+  "adminRefresh": "تحديث",
+  "adminTodayRevenue": "إيراد اليوم",
+  "adminTodayVolume": "حجم اليوم",
+  "adminLastSevenDays": "حجم آخر ٧ أيام",
+  "adminCodTitle": "النقدية عند الاستلام",
+  "adminNeedsAttention": "يحتاج انتباه",
+  "adminQuickTools": "أدوات سريعة",
+  "adminSystemState": "حالة النظام",
+  "adminOrdersLabel": "طلب",
+  "adminTripsLabel": "رحلة",
+  "adminCompletedLabel": "مكتملة",
+  "adminCommissionLabel": "عمولة",
+  "adminPendingPayoutsLabel": "تعويضات",
+  "adminOwedToShippers": "مستحق للشاحنين",
+  "adminDriverShortages": "نقص عند السائقين",
+  "adminAwaitingSettlement": "ينتظر التسوية",
+  "adminLedgerBalanced": "الدفتر متوازن",
+  "adminLedgerImbalance": "الدفتر غير متوازن",
+  "adminSearchHint": "ابحث برقم الطلب، اللوحة، السائق أو المسار",
+  "adminAll": "الكل",
+  "adminScheduled": "مجدول",
+  "adminAssigned": "معيّن",
+  "adminInTransit": "في الطريق",
+  "adminDelivered": "مسلَّم",
+  "adminCancelled": "ملغي",
+  "adminNewest": "الأحدث",
+  "adminHighestValue": "الأعلى قيمة",
+  "adminVisibleOrders": "ظاهر",
+  "adminVisibleValue": "قيمة الظاهر",
+  "adminUnassigned": "بلا تعيين",
+  "adminNoOrders": "لا توجد طلبات بهذه التصفية",
+  "adminNoOrdersHint": "غيّر الحالة أو امسح البحث",
+  "adminAssign": "تعيين",
+  "adminChangeStatus": "تغيير الحالة",
+  "adminDetails": "التفاصيل",
+  "adminNoTrip": "لا توجد رحلة لهذا الطلب بعد، فلا يمكن التعيين ولا تغيير الحالة",
+  "adminAssignTitle": "تعيين شاحنة وسائق",
+  "adminTruck": "الشاحنة",
+  "adminDriver": "السائق",
+  "adminConfirmAssign": "تأكيد التعيين",
+  "adminOverrideTitle": "تغيير حالة الرحلة",
+  "adminReason": "سبب التغيير (٣ أحرف على الأقل)",
+  "adminReasonRequired": "اكتب سببًا واضحًا قبل التنفيذ",
+  "adminApply": "تنفيذ",
+  "adminDone": "تم",
+  "adminTrucks": "الشاحنات",
+  "adminDrivers": "السائقون",
+  "adminTruckClasses": "فئات الشاحنات",
+  "adminDocuments": "المستندات",
+  "adminUtilisation": "التشغيل",
+  "adminRevenue": "الإيراد",
+  "adminOnTime": "الالتزام بالموعد",
+  "adminEarnings": "المستحقات",
+  "adminRating": "التقييم",
+  "adminSuspend": "إيقاف",
+  "adminActivate": "تفعيل",
+  "adminNoFleet": "لا توجد شاحنات في الأسطول",
+  "adminNoDrivers": "لا يوجد سائقون",
+  "adminNoTypes": "لا توجد فئات شاحنات",
+  "adminBaseFare": "أجرة أساسية",
+  "adminPerKm": "لكل كيلومتر",
+  "adminPerTonOverFirst": "لكل طن زائد",
+  "adminCoolingFee": "رسوم تبريد",
+  "adminCapacity": "السعة",
+  "adminRefrigerated": "مبرد",
+  "adminNoPricing": "لا توجد قاعدة تسعير لهذه الفئة",
+  "adminTotalReceivable": "إجمالي المستحقات",
+  "adminOverLimit": "متجاوز الحد",
+  "adminCreditLimit": "حد الائتمان",
+  "adminReceivable": "المستحق",
+  "adminNoCustomers": "لا توجد حسابات عملاء",
+  "adminOwnerCompany": "شركة",
+  "adminOwnerClient": "عميل",
+  "adminOwnerDriver": "سائق",
+  "adminOwnerPlatform": "المنصة",
+  "adminExpected": "المتوقع",
+  "adminCollected": "المحصّل",
+  "adminNet": "الصافي",
+  "adminSettle": "تسوية",
+  "adminShortfall": "نقص نقدية",
+  "adminNoCollections": "لا توجد تحصيلات",
+  "adminSettleConfirm": "تسوية هذا التحصيل إلى محفظة الشاحن؟",
+  "adminCancel": "إلغاء",
+  "adminPending": "قيد التحصيل",
+  "adminSettled": "مسوّى",
+  "adminShortStatus": "نقص",
+  "adminCollectedStatus": "محصَّل",
+  "adminStatusLabel": "الحالة",
+  "adminCompany": "الشركة",
+  "adminDistance": "المسافة",
+  "adminWeight": "الوزن",
+  "adminAmount": "المبلغ",
+  "adminPlate": "اللوحة",
+  "adminTruckClass": "الفئة",
+  "sheetDeliveryProof": "إثبات التسليم",
+  "sheetReceiverName": "اسم المستلم",
+  "sheetNoteOptional": "ملاحظة (اختياري)",
+  "sheetOpeningCamera": "بنفتح الكاميرا...",
+  "sheetTakePhoto": "التقط صورة التسليم",
+  "sheetPhotoTaken": "صورة اتالتقطت — غيّرها",
+  "sheetConfirmDelivery": "تأكيد التسليم",
+  "sheetRoadIssue": "مشكلة في الطريق",
+  "sheetDetailsOptional": "تفاصيل (اختياري)",
+  "sheetSendOperator": "إرسال للمشغّل",
+  "sheetTripFailed": "تعذّرت الرحلة",
+  "sheetPickReason": "اختر السبب. الإغلاق نهائي ولا يمكن الرجوع عنه من التطبيق.",
+  "sheetConfirmFailure": "تأكيد التعذّر",
+  "sheetCashCollection": "تحصيل نقدي",
+  "sheetAmountDue": "المطلوب تحصيله",
+  "sheetAmountReceived": "المبلغ المستلم (ج.م)",
+  "sheetAmountMatches": "المبلغ مطابق",
+  "sheetShortTitle": "نقص {amount}",
+  "@sheetShortTitle": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sheetShortMsg": "سيُسجَّل التحصيل كنقص في النقدية ويراجعه المشغّل.",
+  "sheetOverTitle": "أكبر من المطلوب بـ {amount}",
+  "@sheetOverTitle": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sheetOverMsg": "لا يمكن تسجيل أكثر من المبلغ المطلوب. أعد العدّ.",
+  "sheetConfirmCollection": "تأكيد التحصيل",
+  "tripSyncedActions": "تم تنفيذ {count} إجراء كان مستني الشبكة",
+  "@tripSyncedActions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tripNotFound": "الرحلة غير موجودة",
+  "tripRoute": "المسار",
+  "tripStartNav": "ابدأ الملاحة",
+  "tripTruck": "الشاحنة",
+  "tripTruckUnset": "غير محدد",
+  "tripStages": "مراحل الرحلة",
+  "tripShareLocation": "مشاركة الموقع",
+  "tripPickupProof": "إثبات استلام الشحنة",
+  "tripPendingActions": "في {count} إجراء متسجل على الجهاز مستني الشبكة",
+  "@tripPendingActions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tripSyncNow": "مزامنة الآن",
+  "tripClosed": "الرحلة مغلقة",
+  "tripClosedMsg": "لا توجد إجراءات متاحة. تواصل مع المشغّل لو في خطأ.",
+  "tripCollectTitle": "حصّل {amount} نقداً",
+  "@tripCollectTitle": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "tripCollectMsg": "التسليم تم. سجّل المبلغ المستلم لإغلاق التحصيل.",
+  "tripCollectionRecorded": "تم تسجيل التحصيل",
+  "tripNotAuthorized": "حسابك غير مفوّض بالتحصيل",
+  "tripCollectFailed": "تعذّر تسجيل التحصيل",
+  "tripHandCash": "سلّم المبلغ للمشغّل وسيسجّله. صلاحية التحصيل لم تُفعَّل لحساب السائق بعد.",
+  "tripOfflineQueueFailed": "الشبكة مقطوعة وتعذر تسجيل الإجراء على الجهاز. جرّب تاني.",
+  "tripOfflineQueued": "الشبكة مقطوعة. سجّلنا \"{to}\" على الجهاز وهيتنفذ لما الشبكة ترجع.",
+  "@tripOfflineQueued": {
+    "placeholders": {
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "tripOfflineQueuedProof": "الشبكة مقطوعة. سجّلنا \"{to}\" وصورة التسليم على الجهاز وهتتنفذ لما الشبكة ترجع.",
+  "@tripOfflineQueuedProof": {
+    "placeholders": {
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "tripIssueSent": "تم إرسال المشكلة للمشغّل",
+  "tripIssueFailed": "تعذر إرسال المشكلة ({code})",
+  "@tripIssueFailed": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "tripRefuseTitle": "العميل رفض الدفع؟",
+  "tripRefuseBody": "سيُسجَّل رفض التحصيل ويراجعه المشغّل. لا يمكن التراجع من التطبيق.",
+  "tripBack": "رجوع",
+  "tripConfirmRefuse": "تأكيد الرفض",
+  "tripRefusalRecorded": "سُجِّل رفض التحصيل",
+  "tripErrTransition": "الانتقال غير مسموح من الحالة الحالية.",
+  "tripErrNetwork": "لا يوجد اتصال. لم يتغير شيء.",
+  "tripErrForbidden": "ليس لديك صلاحية على هذه الرحلة.",
+  "tripRecordCollection": "تسجيل التحصيل {amount}",
+  "@tripRecordCollection": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "tripCustomerRefused": "العميل رفض الدفع",
+  "tripCouldNotComplete": "تعذّرت الرحلة",
+  "tripRoadIssue": "مشكلة في الطريق",
+  "guideTitle": "دليل التطبيق",
+  "guideIntro": "تطبيق شحن للشركات: تطلب الشحنة، تتابعها على الخريطة، وتُسوّى من المحفظة أو بالتحصيل عند التسليم.",
+  "guideHowTitle": "كيف يعمل التطبيق",
+  "guideScreensTitle": "الشاشات",
+  "guideMoneyTitle": "المحفظة والتحصيل",
+  "guidePhotosTitle": "الصور وتراخيصها",
+  "guideStep1T": "اطلب الشحنة",
+  "guideStep1B": "أدخل موقع الاستلام والتسليم، وزن البضاعة ونوعها، ثم أرسل الطلب.",
+  "guideStep2T": "استلم السعر",
+  "guideStep2B": "يصلك إجمالي السعر قبل التأكيد، ويظهر الطلب في قائمة طلباتك.",
+  "guideStep3T": "تُعيَّن الشاحنة",
+  "guideStep3B": "تُربط الشحنة بشاحنة وسائق، ويظهر رقم الرحلة في تفاصيل الطلب.",
+  "guideStep4T": "تابع على الخريطة",
+  "guideStep4B": "موقع الشاحنة يتحدث أولًا بأول مع المحطات والمسافة المتبقية.",
+  "guideStep5T": "التسليم والحساب",
+  "guideStep5B": "عند التسليم تُخصم قيمة الشحنة من المحفظة أو تُحصَّل نقدًا.",
+  "guideScr1T": "الطلبات",
+  "guideScr1B": "كل شحناتك بحالة كل واحدة، مع بحث وترتيب.",
+  "guideScr2T": "تفاصيل الطلب",
+  "guideScr2B": "المسار، الوزن، التاريخ، المبلغ، والرحلة المرتبطة.",
+  "guideScr3T": "التتبع",
+  "guideScr3B": "خريطة حيّة للشاحنة، المحطات، والمسافة المتبقية.",
+  "guideScr4T": "المحفظة",
+  "guideScr4B": "الرصيد المتاح والمحتجز وحركة الحساب.",
+  "guideScr5T": "التحصيل",
+  "guideScr5B": "مبالغ التحصيل عند التسليم وحالة تسويتها.",
+  "guideScr6T": "الحساب",
+  "guideScr6B": "بيانات الشركة، الصلاحيات، وهذه الصفحة.",
+  "guideMoney1T": "الرصيد المتاح",
+  "guideMoney1B": "ما يمكن استخدامه لدفع الشحنات الآن.",
+  "guideMoney2T": "المحتجز",
+  "guideMoney2B": "مبالغ محجوزة لشحنات جارية ولم تُسوَّ بعد.",
+  "guideMoney3T": "التحصيل",
+  "guideMoney3B": "إذا كان الاتفاق تحصيلًا عند التسليم، يظهر المبلغ في شاشة التحصيل حتى تُسجَّل التسوية.",
+  "guideLicenceNote": "صور التطبيق من ويكيميديا كومنز وPexels. الصور المذكورة أدناه برخصة CC BY أو CC BY-SA وتتطلب ذكر المؤلف والرخصة والمصدر، وهذا ما توثّقه هذه القائمة.",
+  "guideDeeds": "نصوص الرخص",
+  "createRecipientSection": "بيانات المستلم",
+  "createRecipientName": "اسم المستلم (اختياري)",
+  "createRecipientPhone": "موبايل المستلم (اختياري)",
+  "createRecipientHint": "السواق بيكلم المستلم على الرقم ده لما يوصل.",
+  "createScheduleTitle": "موعد التحميل",
+  "createScheduleNone": "أقرب وقت متاح",
+  "createSchedulePick": "اختار اليوم والساعة",
+  "createScheduleHint": "لو محدّدتش موعد، الطلب بيتعرض على السواقين على طول.",
+  "createScheduleClear": "مسح الموعد",
+  "createSchedulePicked": "التحميل",
+  "createSchedulePast": "الوقت اللي اختارته فات، اختار وقت جاي."
+}

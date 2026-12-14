@@ -1,0 +1,69 @@
+name: Android APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Analyze (non-blocking)
+        run: flutter analyze
+        continue-on-error: true
+
+      # رقم البيلد بيزيد مع كل تشغيل والتوقيع ثابت. البداية 20000 عشان تكون أعلى من أي نسخة قديمة اتبنت بـ split-per-abi (1001/2001/4001).
+      - name: Build release APK
+        run: flutter build apk --release --build-number=$((20000 + GITHUB_RUN_NUMBER))
+
+      - name: Verify APK (package, version, SDK, signature)
+        run: |
+          APK=build/app/outputs/flutter-apk/app-release.apk
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          $BT/aapt2 dump badging $APK | grep -E "^package:|sdkVersion|targetSdkVersion|native-code"
+          $BT/apksigner verify --verbose --print-certs $APK | head -12
+          VC=$($BT/aapt2 dump badging $APK | sed -n "s/.*versionCode='\([0-9]*\)'.*/\1/p" | head -1)
+          echo "versionCode=$VC"
+          test "$VC" -gt 4001
+
+      - name: Name the APK
+        run: cp build/app/outputs/flutter-apk/app-release.apk build/app/outputs/flutter-apk/zcargo.apk
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: zcargo-apk
+          path: build/app/outputs/flutter-apk/zcargo.apk
+          retention-days: 30
+
+      # رابط تنزيل مباشر من GitHub (الريبو خاص: يفتح وأنت داخل حسابك).
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: ZCargo build ${{ github.run_number }}
+          files: build/app/outputs/flutter-apk/zcargo.apk
+          make_latest: true
