@@ -1,6 +1,6 @@
 # ZCargo — حزمة مصدر التطبيق لنشر Google Play
 
-نسخة المصدر الكاملة لتطبيق ZCargo (Flutter) كما بُنيت في **build-25** (الكوميت `aac3ace`)، من غير مجلدات `.dart_tool` و`build` و`android/.gradle`، ومن غير أي ملف تاني اتشال.
+نسخة المصدر الكاملة لتطبيق ZCargo (Flutter) كما بُنيت في **build-28**، من غير مجلدات `.dart_tool` و`build` و`android/.gradle`، ومن غير أي ملف تاني اتشال.
 
 ## المتطلبات
 
@@ -27,13 +27,13 @@ flutter build apk --release           # ملف APK للتجربة
 
 ## Firebase
 
-- ملف `android/app/google-services.json` الموجود لسه بإعداد المشروع القديم (z-speed-test). الباكدج بقى `com.zcargo.app`، فمحتاج ملف google-services.json جديد مسجّل على الباكدج ده قبل أي build، وإلا الـGoogle Services plugin هيرفض البناء.
+- ملف `android/app/google-services.json` جاهز للبناء، ومربوط بمشروع Firebase `modular-visitor-419400` على الباكدج `com.zcargo.app`.
 - مشروع Firebase: `z-speed-test`.
 - محتاجين إضافة `nour.drmosh@gmail.com` بصفة **Editor** على المشروع من Firebase Console ← Project settings ← Users and permissions.
 
 ## حساب المراجعين (Google Play Console)
 
-- الإيميل: `umaressayed+playreview@gmail.com`
+- الإيميل: `zcargo.reviewer@gmail.com`
 - الباسورد: في Play Console ← App content ← App access، ومحفوظ في الخزنة عندنا.
 - الحساب مفعّل على البرودكشن وجاهز للدخول مباشرة من غير أي رمز تحقق.
 
