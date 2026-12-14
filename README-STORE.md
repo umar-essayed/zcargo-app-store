@@ -27,7 +27,7 @@ flutter build apk --release           # ملف APK للتجربة
 
 ## Firebase
 
-- ملف `android/app/google-services.json` موجود وجاهز للبناء.
+- ملف `android/app/google-services.json` الموجود لسه بإعداد المشروع القديم (z-speed-test). الباكدج بقى `com.zcargo.app`، فمحتاج ملف google-services.json جديد مسجّل على الباكدج ده قبل أي build، وإلا الـGoogle Services plugin هيرفض البناء.
 - مشروع Firebase: `z-speed-test`.
 - محتاجين إضافة `nour.drmosh@gmail.com` بصفة **Editor** على المشروع من Firebase Console ← Project settings ← Users and permissions.
 
